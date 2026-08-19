@@ -1,0 +1,128 @@
+<nav class="navbar">
+
+  <!-- 3D Background Glow -->
+  <div class="nav-glow glow-one"></div>
+  <div class="nav-glow glow-two"></div>
+
+  <div class="navbar-container">
+
+    <!-- LOGO -->
+    <a class="brand" href="#">
+
+      <div class="logo-3d">
+        <span class="logo-icon">⚙</span>
+      </div>
+
+      <div class="brand-text">
+        <span class="brand-main">AUTO</span>
+        <span class="brand-sub">PARTS</span>
+      </div>
+
+    </a>
+
+
+    <!-- DESKTOP NAVIGATION -->
+    <div class="nav-links">
+
+      <a href="#home" class="nav-link active">
+        <span>Home</span>
+      </a>
+
+      <a href="#products" class="nav-link">
+        <span>Products</span>
+      </a>
+
+      <a href="#categories" class="nav-link">
+        <span>Categories</span>
+      </a>
+
+      <a href="#orders" class="nav-link">
+        <span>Orders</span>
+      </a>
+
+      <a href="#about" class="nav-link">
+        <span>About</span>
+      </a>
+
+    </div>
+
+
+    <!-- RIGHT SIDE -->
+    <div class="nav-actions">
+
+      <!-- SEARCH -->
+      <button class="icon-btn search-btn" aria-label="Search">
+        <span>⌕</span>
+      </button>
+
+
+      <!-- CART -->
+      <button class="cart-btn" aria-label="Shopping cart">
+
+        <span class="cart-icon">🛒</span>
+
+        <span class="cart-count">3</span>
+
+      </button>
+
+
+      <!-- LOGIN -->
+      <button class="login-btn">
+
+        <span>Login</span>
+
+        <span class="login-arrow">→</span>
+
+      </button>
+
+    </div>
+
+
+    <!-- MOBILE BUTTON -->
+    <button
+      class="menu-btn"
+      (click)="toggleMenu()"
+      [class.open]="menuOpen()"
+      aria-label="Toggle menu">
+
+      <span></span>
+      <span></span>
+      <span></span>
+
+    </button>
+
+  </div>
+
+
+  <!-- MOBILE MENU -->
+  <div
+    class="mobile-menu"
+    [class.show]="menuOpen()">
+
+    <a href="#home" (click)="closeMenu()">
+      Home
+    </a>
+
+    <a href="#products" (click)="closeMenu()">
+      Products
+    </a>
+
+    <a href="#categories" (click)="closeMenu()">
+      Categories
+    </a>
+
+    <a href="#orders" (click)="closeMenu()">
+      Orders
+    </a>
+
+    <a href="#about" (click)="closeMenu()">
+      About
+    </a>
+
+    <button class="mobile-login">
+      Login →
+    </button>
+
+  </div>
+
+</nav>
